@@ -1684,7 +1684,7 @@ wheels = [
 
 [[package]]
 name = "osmnx"
-version = "2.2.0"
+version = "2.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "geopandas" },
@@ -1694,9 +1694,9 @@ dependencies = [
     { name = "requests" },
     { name = "shapely" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/97/28/88068f1e7e9c6f31da91fed370d2b4a17933fc0b534d6b435db54ad8b9e8/osmnx-2.2.0.tar.gz", hash = "sha256:da7dd76814f3c8c8eee913e1f13f1505d74e946fcd5e015a0d3e2f7de5280576", size = 95136, upload-time = "2026-11-18T21:40:25.865Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/49/ff1b2cbf346e2e2a69d12b3bd7e5adaa7cebb4e13af3f5c58e5095f49ee2/osmnx-2.2.1.tar.gz", hash = "sha256:349734979f2892f1c39d1ac2591a2ce81067b926fe3b09438e8b660798529d7a", size = 95122, upload-time = "2027-01-01T16:10:55.524Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b3/fd/23e4594b0f3a3dc95a7783c38b66785a7194b9d4f72f963ef7a9ff06ce87/osmnx-2.2.0-py3-none-any.whl", hash = "sha256:1df6d0cacedfd2189e33fda9358af631d54eaec545d613bf022ae769f8f179cd", size = 108068, upload-time = "2026-11-18T21:40:24.303Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/85/594c8917fde4874cc514f3d722db7c17351de531aa6f242bc270e21c2da4/osmnx-2.2.1-py3-none-any.whl", hash = "sha256:0f71a764bf18225234387c831f0ab1d193617a0616ec47361881a36594f283ab", size = 108070, upload-time = "2027-01-01T16:10:54.292Z" },
 ]
 
 [package.optional-dependencies]
@@ -1711,7 +1711,7 @@ all = [
 
 [[package]]
 name = "osmnx-examples"
-version = "2.2.0"
+version = "2.2.1"
 source = { virtual = "." }
 dependencies = [
     { name = "osmnx", extra = ["all"] },
@@ -1739,7 +1739,7 @@ requires-dist = [
     { name = "igraph", marker = "extra == 'examples'" },
     { name = "jupyterlab", marker = "extra == 'examples'" },
     { name = "mapclassify", marker = "extra == 'examples'" },
-    { name = "osmnx", extras = ["all"], specifier = "==2.2.0" },
+    { name = "osmnx", extras = ["all"], specifier = "==2.2.1" },
 ]
 provides-extras = ["examples"]
 
